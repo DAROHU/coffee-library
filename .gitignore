@@ -1,0 +1,17 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Env
+.env
+
+# Prisma
+dev.db
+dev.db-journal
+
+# Mac
+.DS_Store
+
+# Build
+dist/
+build/
